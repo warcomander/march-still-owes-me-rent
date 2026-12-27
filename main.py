@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Your Pillow's Funniest One-Line Complaint About You.
 
-Writes the pillow's one-line complaint (76 characters, one sentence)
+Writes the pillow's one-line complaint (75 characters, one sentence)
 to entry.txt in $MAKEFUN_OUTPUT_DIR, falling back to /output.
 """
 import os
